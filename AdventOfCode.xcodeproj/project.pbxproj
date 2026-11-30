@@ -90,6 +90,22 @@
 		B93F1BB5293C12EA008D5BD1 /* Day25.swift in Sources */ = {isa = PBXBuildFile; fileRef = B93AB244291D93160032E7E9 /* Day25.swift */; };
 		B93F1BB6293C12EA008D5BD1 /* Day25.swift in Sources */ = {isa = PBXBuildFile; fileRef = B93AB244291D93160032E7E9 /* Day25.swift */; };
 		B93F1BB7293C12ED008D5BD1 /* Day25Tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B93AB246291D93160032E7E9 /* Day25Tests.swift */; };
+		B94316C930BF935900D979C5 /* Point.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9764F7B30BDBFF600FFB062 /* Point.swift */; };
+		B94316CA30BF935900D979C5 /* Point3D.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9764F7C30BDBFF600FFB062 /* Point3D.swift */; };
+		B94316CB30BF935900D979C5 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9764F7930BDBFF600FFB062 /* Extensions.swift */; };
+		B94316CC30BF935900D979C5 /* ElfCode.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9764F7830BDBFF600FFB062 /* ElfCode.swift */; };
+		B94316CD30BF935900D979C5 /* Queue.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9764F7D30BDBFF600FFB062 /* Queue.swift */; };
+		B94316CE30BF935900D979C5 /* Vector.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9764F7E30BDBFF600FFB062 /* Vector.swift */; };
+		B94316CF30BF935900D979C5 /* AStar.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9764F7730BDBFF600FFB062 /* AStar.swift */; };
+		B94316D030BF935900D979C5 /* Math.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9764F7A30BDBFF600FFB062 /* Math.swift */; };
+		B9764F8030BDBFF600FFB062 /* Point.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9764F7B30BDBFF600FFB062 /* Point.swift */; };
+		B9764F8130BDBFF600FFB062 /* Vector.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9764F7E30BDBFF600FFB062 /* Vector.swift */; };
+		B9764F8230BDBFF600FFB062 /* ElfCode.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9764F7830BDBFF600FFB062 /* ElfCode.swift */; };
+		B9764F8330BDBFF600FFB062 /* AStar.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9764F7730BDBFF600FFB062 /* AStar.swift */; };
+		B9764F8430BDBFF600FFB062 /* Math.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9764F7A30BDBFF600FFB062 /* Math.swift */; };
+		B9764F8530BDBFF600FFB062 /* Queue.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9764F7D30BDBFF600FFB062 /* Queue.swift */; };
+		B9764F8630BDBFF600FFB062 /* Point3D.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9764F7C30BDBFF600FFB062 /* Point3D.swift */; };
+		B9764F8730BDBFF600FFB062 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9764F7930BDBFF600FFB062 /* Extensions.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -218,6 +234,14 @@
 		B93F1B60293C0C9E008D5BD1 /* Entry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Entry.swift; sourceTree = "<group>"; };
 		B9584841295B716700B2A37C /* Secrets.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Secrets.xcconfig; sourceTree = "<group>"; };
 		B9584842295B7F6200B2A37C /* Secrets.example.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Secrets.example.xcconfig; sourceTree = "<group>"; };
+		B9764F7730BDBFF600FFB062 /* AStar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AStar.swift; sourceTree = "<group>"; };
+		B9764F7830BDBFF600FFB062 /* ElfCode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ElfCode.swift; sourceTree = "<group>"; };
+		B9764F7930BDBFF600FFB062 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		B9764F7A30BDBFF600FFB062 /* Math.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Math.swift; sourceTree = "<group>"; };
+		B9764F7B30BDBFF600FFB062 /* Point.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Point.swift; sourceTree = "<group>"; };
+		B9764F7C30BDBFF600FFB062 /* Point3D.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Point3D.swift; sourceTree = "<group>"; };
+		B9764F7D30BDBFF600FFB062 /* Queue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Queue.swift; sourceTree = "<group>"; };
+		B9764F7E30BDBFF600FFB062 /* Vector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Vector.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -279,6 +303,7 @@
 				B93AB273291D93170032E7E9 /* Day23 */,
 				B93AB28B291D93170032E7E9 /* Day24 */,
 				B93AB243291D93160032E7E9 /* Day25 */,
+				B9764F7F30BDBFF600FFB062 /* Helpers */,
 				B93AB20F291C2A130032E7E9 /* Products */,
 				B93F1B4E293C0C14008D5BD1 /* Frameworks */,
 			);
@@ -571,6 +596,21 @@
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
+		B9764F7F30BDBFF600FFB062 /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				B9764F7730BDBFF600FFB062 /* AStar.swift */,
+				B9764F7830BDBFF600FFB062 /* ElfCode.swift */,
+				B9764F7930BDBFF600FFB062 /* Extensions.swift */,
+				B9764F7A30BDBFF600FFB062 /* Math.swift */,
+				B9764F7B30BDBFF600FFB062 /* Point.swift */,
+				B9764F7C30BDBFF600FFB062 /* Point3D.swift */,
+				B9764F7D30BDBFF600FFB062 /* Queue.swift */,
+				B9764F7E30BDBFF600FFB062 /* Vector.swift */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXHeadersBuildPhase section */
@@ -745,6 +785,14 @@
 				B93F1B9D293C12AD008D5BD1 /* Day17.swift in Sources */,
 				B93F1BA9293C12CA008D5BD1 /* Day21.swift in Sources */,
 				B93F1BA3293C12BC008D5BD1 /* Day19.swift in Sources */,
+				B94316C930BF935900D979C5 /* Point.swift in Sources */,
+				B94316CA30BF935900D979C5 /* Point3D.swift in Sources */,
+				B94316CB30BF935900D979C5 /* Extensions.swift in Sources */,
+				B94316CC30BF935900D979C5 /* ElfCode.swift in Sources */,
+				B94316CD30BF935900D979C5 /* Queue.swift in Sources */,
+				B94316CE30BF935900D979C5 /* Vector.swift in Sources */,
+				B94316CF30BF935900D979C5 /* AStar.swift in Sources */,
+				B94316D030BF935900D979C5 /* Math.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -783,6 +831,14 @@
 				B93F1BB7293C12ED008D5BD1 /* Day25Tests.swift in Sources */,
 				B93F1BB3293C12E1008D5BD1 /* Day24.swift in Sources */,
 				B93F1BAA293C12CA008D5BD1 /* Day21.swift in Sources */,
+				B9764F8030BDBFF600FFB062 /* Point.swift in Sources */,
+				B9764F8130BDBFF600FFB062 /* Vector.swift in Sources */,
+				B9764F8230BDBFF600FFB062 /* ElfCode.swift in Sources */,
+				B9764F8330BDBFF600FFB062 /* AStar.swift in Sources */,
+				B9764F8430BDBFF600FFB062 /* Math.swift in Sources */,
+				B9764F8530BDBFF600FFB062 /* Queue.swift in Sources */,
+				B9764F8630BDBFF600FFB062 /* Point3D.swift in Sources */,
+				B9764F8730BDBFF600FFB062 /* Extensions.swift in Sources */,
 				B93F1BB4293C12E6008D5BD1 /* Day24Tests.swift in Sources */,
 				B93F1B8A293C1279008D5BD1 /* Day10Tests.swift in Sources */,
 				B93F1B80293C125E008D5BD1 /* Day7Tests.swift in Sources */,
