@@ -16,7 +16,7 @@ final class Day1: Day {
             .sorted {
                 $0.value < $1.value
             }
-            .suffix(3)
+            .prefix(3)
             .map { Int($0.key)! }
             .reduce(1, *)
             .description

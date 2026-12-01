@@ -35,6 +35,6 @@ final class Day1Tests: XCTestCase {
 43
 76
 """
-        XCTAssertEqual(day.run(input: input), "186276")
+        XCTAssertEqual(day.run(input: input), "193050")
     }
 }
