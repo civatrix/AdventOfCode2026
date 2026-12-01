@@ -9,6 +9,16 @@ import Foundation
 
 final class Day1: Day {
     func run(input: String) -> String {
-        return ""
+        input.lines
+            .reduce(into: [String:Int]()) { partialResult, next in
+                partialResult[next, default: 0] += 1
+            }
+            .sorted {
+                $0.value < $1.value
+            }
+            .suffix(3)
+            .map { Int($0.key)! }
+            .reduce(1, *)
+            .description
     }
 }
