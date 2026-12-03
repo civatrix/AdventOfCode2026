@@ -13,32 +13,32 @@ final class Day2Tests: XCTestCase {
     func testDay() throws {
         let input =
 """
-obbvb
+rybryb
 """
-        XCTAssertEqual(day.run(input: input), "16")
+        XCTAssertEqual(day.run(input: input), "32")
     }
     
     func testDay2() throws {
         let input =
 """
-roygbv
+vrvbvg
 """
-        XCTAssertEqual(day.run(input: input), "11")
+        XCTAssertEqual(day.run(input: input), "33")
     }
     
     func testDay3() throws {
         let input =
 """
-vbgyor
+groovyyoyo
 """
-        XCTAssertEqual(day.run(input: input), "30")
+        XCTAssertEqual(day.run(input: input), "55")
     }
     
     func testDay4() throws {
         let input =
 """
-vvvvvv
+roygbvroygbvroygbv
 """
-        XCTAssertEqual(day.run(input: input), "35")
+        XCTAssertEqual(day.run(input: input), "103")
     }
 }
