@@ -82,11 +82,11 @@
       <CommandLineArguments>
          <CommandLineArgument
             argument = "-d 3"
-            isEnabled = "YES">
+            isEnabled = "NO">
          </CommandLineArgument>
          <CommandLineArgument
             argument = "-y 2026"
-            isEnabled = "YES">
+            isEnabled = "NO">
          </CommandLineArgument>
          <CommandLineArgument
             argument = "-c $(SESSION_COOKIE)"
