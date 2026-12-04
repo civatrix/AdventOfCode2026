@@ -19,18 +19,58 @@ final class Day3Tests: XCTestCase {
 .#.#.
 .##.#
 """
-        XCTAssertEqual(day.run(input: input), "1")
+        XCTAssertEqual(day.run(input: input), "5")
     }
     
     func testDay2() throws {
         let input =
 """
-#####
-#####
-#####
-#####
-#####
+#######
+#######
+#######
+#######
+#######
+#######
+#######
 """
-        XCTAssertEqual(day.run(input: input), "30")
+        XCTAssertEqual(day.run(input: input), "196")
+    }
+    
+    func testDay3() throws {
+        let input =
+"""
+#...#
+.....
+.....
+.....
+#...#
+"""
+        XCTAssertEqual(day.run(input: input), "1")
+    }
+    
+    func testDay4() throws {
+        let input =
+"""
+.#...
+....#
+.....
+#....
+...#.
+"""
+        XCTAssertEqual(day.run(input: input), "1")
+    }
+    
+    func testDay5() throws {
+        let input =
+"""
+..#....
+....#..
+.#....#
+...#...
+#....#.
+..#....
+....#..
+"""
+        XCTAssertEqual(day.run(input: input), "6")
     }
 }

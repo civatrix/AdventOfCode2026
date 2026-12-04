@@ -9,19 +9,22 @@ import Foundation
 
 final class Day3: Day {
     func run(input: String) -> String {
-        let grid = input.lines.map { $0.map { $0 } }
-        let size = grid.count
+        let grid = input.parseGrid()
+        let size = grid.max()!.y
         
         var count = 0
-        for row in 0..<size {
-            for column in 0..<size {
-                guard grid[column][row] == "#" else {
+        for y in 0..<size {
+            for x in 0..<size {
+                guard grid.contains([x, y]) else {
                     continue
                 }
-                let maxLength = min(size - row, size - column)
-                for length in 1..<maxLength {
-                    if grid[column + length][row] == "#" && grid[column][row + length] == "#" && grid[column + length][row + length] == "#" {
-                        count += 1
+                let maxXOffset = size - x
+                let maxYOffset = size - y
+                for xOffset in 1 ... maxXOffset {
+                    for yOffset in 0 ... maxYOffset {
+                        if grid.contains([x + xOffset, y + yOffset]) && grid.contains([x - yOffset, y + xOffset]) && grid.contains([x + xOffset - yOffset, y + xOffset + yOffset]) {
+                            count += 1
+                        }
                     }
                 }
             }
