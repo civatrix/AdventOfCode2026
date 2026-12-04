@@ -9,9 +9,7 @@ import Foundation
 
 final class Day4: Day {
     func run(input: String) -> String {
-        input.lines
-            .map(process)
-            .sum
+        process(input.replacingOccurrences(of: "\n", with: ""))
             .description
     }
     
